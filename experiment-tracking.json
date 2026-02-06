@@ -1,0 +1,63 @@
+{
+  "experiment": "opus-vs-codex-content-engine",
+  "started": null,
+  "stage1": {
+    "opus": {
+      "started": null,
+      "completed": null,
+      "tokens": null,
+      "cost": null,
+      "commits": null,
+      "loc": null,
+      "features_completed": null,
+      "builds": null,
+      "notes": []
+    },
+    "codex": {
+      "started": null,
+      "completed": null,
+      "tokens": null,
+      "cost": null,
+      "commits": null,
+      "loc": null,
+      "features_completed": null,
+      "builds": null,
+      "notes": []
+    }
+  },
+  "stage2": {
+    "opus_reviews_codex": {
+      "started": null,
+      "completed": null,
+      "critical_issues": null,
+      "major_issues": null,
+      "minor_issues": null,
+      "score": null
+    },
+    "codex_reviews_opus": {
+      "started": null,
+      "completed": null,
+      "critical_issues": null,
+      "major_issues": null,
+      "minor_issues": null,
+      "score": null
+    }
+  },
+  "stage3": {
+    "randomization": {
+      "A": "opus",
+      "B": "codex"
+    },
+    "opus_judgment": {
+      "winner": null,
+      "confidence": null,
+      "scores": {}
+    },
+    "codex_judgment": {
+      "winner": null,
+      "confidence": null,
+      "scores": {}
+    }
+  },
+  "interventions": []
+}

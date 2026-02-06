@@ -1,0 +1,13 @@
+
+> content-engine-opencode-v2@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 1801 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB │ gzip:   0.27 kB
+dist/assets/index-CLb_igVz.css   13.29 kB │ gzip:   3.55 kB
+dist/assets/index-3ovBKzLy.js   363.08 kB │ gzip: 111.36 kB
+✓ built in 1.07s

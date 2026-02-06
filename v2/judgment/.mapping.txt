@@ -1,0 +1,1 @@
+SECRET: A=opencode, B=opus
